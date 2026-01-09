@@ -1,0 +1,12 @@
+{
+  "network": "amoy",
+  "contractAddress": "0x1F9122ee949F18B106Dacf63D35D3D7E6F1ea207",
+  "owner": "0xEF6910f364B16fba09333C4116C603b3B6961aB8",
+  "deployer": "0xEF6910f364B16fba09333C4116C603b3B6961aB8",
+  "blockNumber": 32001068,
+  "timestamp": "2026-01-09T10:24:56.847Z",
+  "chainId": "80002",
+  "contractName": "Digital Credential",
+  "contractSymbol": "DCRED",
+  "explorerUrl": "https://amoy.polygonscan.com/address/0x1F9122ee949F18B106Dacf63D35D3D7E6F1ea207"
+}
