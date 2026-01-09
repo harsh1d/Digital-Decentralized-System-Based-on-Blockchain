@@ -67,11 +67,10 @@ npm install
    NEXT_PUBLIC_CHAIN_ID=80002
 
    # Your wallet private key (for deployment only - KEEP SECRET!)
-   PRIVATE_KEY=987712a10a63206255e026d86c5ccf4ae89c525b0216892419e568c156d6cc91
-
+   PRIVATE_KEY=987712a10a63206255e026d86c5
    # Pinata API credentials (from https://pinata.cloud)
-   NEXT_PUBLIC_PINATA_API_KEY=b71fa911f1e1d55e72cb
-   NEXT_PUBLIC_PINATA_SECRET_KEY=b985e1349305d662a0a5226f3fd117348beee9cf6c620a020952a0c4b5b9737e
+   NEXT_PUBLIC_PINATA_API_KEY=b71fa911f1e
+   NEXT_PUBLIC_PINATA_SECRET_KEY=b985e1349305d662a0a5226f3fc4b5b9737e
    PINATA_JWT=your_pinata_jwt_token
    ```
 
@@ -273,3 +272,4 @@ MIT License - feel free to use this for your BTech project!
 **Built with ❤️ for Web3 Education**
 
 Need help? Create an issue or contact the developer!
+
